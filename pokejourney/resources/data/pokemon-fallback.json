@@ -1,0 +1,20 @@
+{
+  "1": [
+    {"id": 1, "name": "bulbasaur"},
+    {"id": 4, "name": "charmander"},
+    {"id": 7, "name": "squirtle"},
+    {"id": 25, "name": "pikachu"}
+  ],
+  "2": [
+    {"id": 152, "name": "chikorita"},
+    {"id": 155, "name": "cyndaquil"},
+    {"id": 158, "name": "totodile"},
+    {"id": 175, "name": "togepi"}
+  ],
+  "3": [
+    {"id": 252, "name": "treecko"},
+    {"id": 255, "name": "torchic"},
+    {"id": 258, "name": "mudkip"},
+    {"id": 280, "name": "ralts"}
+  ]
+}
