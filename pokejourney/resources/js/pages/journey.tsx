@@ -14,8 +14,6 @@ export default function Journey({ sections }: { sections: Section[] }) {
         );
     };
 
-    <a href="/dashboard" className="underline">Dashboard</a>
-
     return (
         <>
             <Head title="Journey" />
@@ -23,9 +21,21 @@ export default function Journey({ sections }: { sections: Section[] }) {
                 <div className="mb-6 flex items-center justify-between">
                     <h1 className="text-3xl font-bold">A Trainer's Journey</h1>
                     {auth?.user ? (
-                        <a href="/favorites" className="underline">My favorites</a>
+                        <div className="flex items-center gap-4">
+                            <a href="/favorites" className="underline">My favorites</a>
+                            <a href="/dashboard" className="underline">Dashboard</a>
+                            <button
+                                onClick={() => router.post('/logout')}
+                                className="rounded border px-3 py-1 text-sm"
+                            >
+                                Log out
+                            </button>
+                        </div>
                     ) : (
-                        <a href="/login" className="underline">Log in to save favorites</a>
+                        <div className="flex items-center gap-4">
+                            <a href="/login" className="underline">Log in</a>
+                            <a href="/register" className="underline">Register</a>
+                        </div>
                     )}
                 </div>
 
