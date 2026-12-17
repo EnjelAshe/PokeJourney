@@ -1,13 +1,34 @@
-import { Head } from '@inertiajs/react';
+import { Head, router, usePage } from '@inertiajs/react';
 
 type Pokemon = { id: number; name: string; image: string };
 type Section = { gen: number; name: string; pokemon: Pokemon[]; fallback: boolean };
 
 export default function Journey({ sections }: { sections: Section[] }) {
+    const { auth } = usePage<any>().props;
+
+    const addFavorite = (p: Pokemon) => {
+        router.post(
+            '/favorites',
+            { pokemon_id: p.id, pokemon_name: p.name },
+            { preserveScroll: true },
+        );
+    };
+
+    <a href="/dashboard" className="underline">Dashboard</a>
+
     return (
         <>
             <Head title="Journey" />
             <div className="mx-auto max-w-6xl p-6">
+                <div className="mb-6 flex items-center justify-between">
+                    <h1 className="text-3xl font-bold">A Trainer's Journey</h1>
+                    {auth?.user ? (
+                        <a href="/favorites" className="underline">My favorites</a>
+                    ) : (
+                        <a href="/login" className="underline">Log in to save favorites</a>
+                    )}
+                </div>
+
                 {sections.map((section) => (
                     <section key={section.gen} className="mb-12">
                         <h2 className="mb-4 text-2xl font-bold">{section.name}</h2>
@@ -21,6 +42,12 @@ export default function Journey({ sections }: { sections: Section[] }) {
                                 <div key={p.id} className="rounded-lg border p-3 text-center">
                                     <img src={p.image} alt={p.name} className="mx-auto h-24 w-24" />
                                     <p className="capitalize">{p.name}</p>
+                                    <button
+                                        onClick={() => addFavorite(p)}
+                                        className="mt-2 rounded border px-2 py-1 text-sm"
+                                    >
+                                        Add to favorites
+                                    </button>
                                 </div>
                             ))}
                         </div>
