@@ -50,6 +50,26 @@ class PokeApiService
         }
     }
 
+        public function allPokemonIndex(): array
+    {
+        $map = [];
+        $fallback = false;
+
+        foreach ([1, 2, 3] as $gen) {
+            $data = $this->generation($gen);
+
+            if ($data['fallback']) {
+                $fallback = true;
+            }
+
+            foreach ($data['pokemon'] as $p) {
+                $map[$p['id']] = $p['name'];
+            }
+        }
+
+        return ['map' => $map, 'fallback' => $fallback];
+    }
+
     private function fallback(int $gen): array
     {
         $path = resource_path('data/pokemon-fallback.json');
@@ -64,4 +84,6 @@ class PokeApiService
     {
         return "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/{$id}.png";
     }
+
+    
 }

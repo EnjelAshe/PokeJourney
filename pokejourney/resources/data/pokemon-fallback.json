@@ -3,18 +3,42 @@
     {"id": 1, "name": "bulbasaur"},
     {"id": 4, "name": "charmander"},
     {"id": 7, "name": "squirtle"},
-    {"id": 25, "name": "pikachu"}
+    {"id": 25, "name": "pikachu"},
+    {"id": 39, "name": "jigglypuff"},
+    {"id": 52, "name": "meowth"},
+    {"id": 54, "name": "psyduck"},
+    {"id": 94, "name": "gengar"},
+    {"id": 129, "name": "magikarp"},
+    {"id": 130, "name": "gyarados"},
+    {"id": 133, "name": "eevee"},
+    {"id": 143, "name": "snorlax"}
   ],
   "2": [
     {"id": 152, "name": "chikorita"},
     {"id": 155, "name": "cyndaquil"},
     {"id": 158, "name": "totodile"},
-    {"id": 175, "name": "togepi"}
+    {"id": 175, "name": "togepi"},
+    {"id": 179, "name": "mareep"},
+    {"id": 196, "name": "espeon"},
+    {"id": 197, "name": "umbreon"},
+    {"id": 202, "name": "wobbuffet"},
+    {"id": 215, "name": "sneasel"},
+    {"id": 245, "name": "suicune"},
+    {"id": 249, "name": "lugia"},
+    {"id": 250, "name": "ho-oh"}
   ],
   "3": [
     {"id": 252, "name": "treecko"},
     {"id": 255, "name": "torchic"},
     {"id": 258, "name": "mudkip"},
-    {"id": 280, "name": "ralts"}
+    {"id": 280, "name": "ralts"},
+    {"id": 282, "name": "gardevoir"},
+    {"id": 302, "name": "sableye"},
+    {"id": 330, "name": "flygon"},
+    {"id": 350, "name": "milotic"},
+    {"id": 359, "name": "absol"},
+    {"id": 373, "name": "salamence"},
+    {"id": 376, "name": "metagross"},
+    {"id": 384, "name": "rayquaza"}
   ]
 }

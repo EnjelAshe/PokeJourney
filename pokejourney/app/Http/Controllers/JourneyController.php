@@ -3,11 +3,12 @@
 namespace App\Http\Controllers;
 
 use App\Services\PokeApiService;
+use Illuminate\Http\Request;
 use Inertia\Inertia;
 
 class JourneyController extends Controller
 {
-    public function index(PokeApiService $pokeApi)
+    public function index(Request $request, PokeApiService $pokeApi)
     {
         $regions = [
             ['gen' => 1, 'name' => 'Kanto'],
@@ -24,6 +25,11 @@ class JourneyController extends Controller
             ];
         });
 
-        return Inertia::render('journey', ['sections' => $sections]);
+        return Inertia::render('journey', [
+            'sections' => $sections,
+            'favoriteIds' => $request->user()
+                ? $request->user()->favorites()->pluck('pokemon_id')
+                : [],
+        ]);
     }
 }
