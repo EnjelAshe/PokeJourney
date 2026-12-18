@@ -4,7 +4,7 @@ Final project for IT 110 (Web Systems and Technologies).
 
 PokeJourney is a single-page web app that tells the story of a trainer travelling through three Pokemon regions (Kanto, Johto and Hoenn). Data comes from the public PokeAPI. Logged-in users can save Pokemon to a personal favorites list, write notes about them, edit those notes and remove them.
 
-Repository: https://github.com/EnjelAshe/PokeJourney
+Repository: https://github.com/EnjelAshe/PokeJourney <br>
 Author: Uramae Chiu (solo project)
 
 ---
@@ -145,5 +145,5 @@ Manual test cases with expected and actual results are in `docs/test-cases.md`.
 
 - Data: PokeAPI (https://pokeapi.co). Sprites and artwork: PokeAPI sprites repository. Pokemon is a trademark of Nintendo, Game Freak and Creatures Inc. This is a student project with no commercial use.
 - Starter code: official Laravel React starter kit.
-- AI tools: [LIST THE AI TOOLS YOU USED AND WHAT FOR, for example "Claude was used for guidance, code suggestions and debugging help. All code was reviewed and understood by the author."]
+- AI tools: Claude was used for guidance, code suggestions and debugging help. All code was reviewed and understood by the author.
 - Fonts: Fredoka (Google Fonts).
