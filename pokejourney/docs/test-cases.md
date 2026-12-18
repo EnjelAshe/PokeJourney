@@ -16,3 +16,6 @@
 | 10 | Type more than 500 characters in a note | Input stops at 500 characters | Pass |
 | 11 | Turn off Wi-Fi, clear cache, open /journey | Amber notice and saved fallback Pokemon shown | Pass |
 | 12 | Wi-Fi off, open /favorites | Saved favorites still listed | Pass |
+| 13 | Open /journey on a phone-sized screen (390 px) | 2 columns, no sideways scrolling | Pass |
+| 14 | Click "Show more" in a region | 24 more Pokemon appear | Pass |
+| 15 | Click a region name in the top bar | Page scrolls to that chapter | Pass |

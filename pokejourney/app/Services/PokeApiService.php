@@ -82,7 +82,7 @@ class PokeApiService
 
     private function imageUrl(int $id): string
     {
-        return "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/{$id}.png";
+        return "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/{$id}.png";
     }
 
     

@@ -19,9 +19,9 @@ How to use: change `[ ]` to `[x]` when a task is done.
 - [x] 24 hour cache (reason: Pokemon data almost never changes)
 - [x] Fallback JSON when the API fails
 - [x] Journey page shows data from the API
-- [ ] Handle favorites whose Pokemon no longer exists in the API
-- [ ] Validation errors and success messages shown on the page
-- [ ] Expand fallback JSON to about 12 Pokemon per region (also used as backup demo data)
+- [x] Handle favorites whose Pokemon no longer exists in the API
+- [x] Validation errors and success messages shown on the page
+- [x] Expand fallback JSON to about 12 Pokemon per region (also used as backup demo data)
 
 ### Authentication, sessions, authorization (15%)
 - [x] Register, login, logout (starter kit)
